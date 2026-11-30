@@ -9,7 +9,7 @@
 
 <div align="center">
 
-[![Commits 90d](https://img.shields.io/badge/Commits_90d-1056-2f6fb2)](https://github.com/QWQcool?tab=overview&from=2026-08-31&to=2026-11-29)
+[![Commits 90d](https://img.shields.io/badge/Commits_90d-1051-2f6fb2)](https://github.com/QWQcool?tab=overview&from=2026-09-01&to=2026-11-30)
 
 ### 🚀 Tech Stack
 
