@@ -1,41 +1,42 @@
 <div align="center">
 
-# Hi, I'm QWQcool 👋
+# 你好，我是 QWQcool 👋
 
-**AI Full-Stack & Agent Infrastructure Engineer**  
-*LLM Gateway · Multi-Node Agent Control Plane · Embedded Vector/Graph Storage*
+**AI 全栈与基础设施工程师**  
+*多上游 LLM 网关路由 · 分布式 Agent 集群控制面 · 嵌入式向量/图记忆引擎*
 
 [![Commits 90d](https://img.shields.io/badge/Commits_90d-1008-2f6fb2)](https://github.com/QWQcool?tab=overview&from=2026-09-13&to=2026-12-12)
-[![VLDB 2027](https://img.shields.io/badge/VLDB_2027-CCF--A_Accepted-1c3557)](https://arxiv.org/html/2605.02171)
+[![VLDB 2027](https://img.shields.io/badge/VLDB_2027-CCF--A_已录用-1c3557)](https://arxiv.org/html/2605.02171)
 [![dsh-trivium npm](https://img.shields.io/npm/dt/dsh-trivium?label=dsh-trivium%20npm&color=2f6fb2)](https://www.npmjs.com/package/dsh-trivium)
-[![Tencent Cloud](https://img.shields.io/badge/Tencent_Cloud-2024_Annual_Author-2f6fb2)](https://cloud.tencent.com/developer/user/10787455)
+[![Tencent Cloud](https://img.shields.io/badge/腾讯云社区-2024_年度作者-2f6fb2)](https://cloud.tencent.com/developer/user/10787455)
 
 </div>
 
 ---
 
-### ⚙️ Production Systems & Engineering Focus
+### ⚙️ 核心生产与工程实践
 
-- **Multi-Upstream LLM API Gateway & Routing Platform** *(Production)*  
-  Core developer on gateway & routing architecture (`Go Gin/Ent` · `Vue 3` · `Python FastAPI/ASGI` · `PostgreSQL` · `Docker`): built an optimistic-lock (`revision`) visual routing workbench with atomic publish/rollback, an ASGI edge gateway featuring bounded wait budgets, streaming anti-truncation continuation, a 50ms pre-billing refusal guard, P95 TTFT delivery tracing, blue-green offline test gates, and automated FinOps gross-margin reconciliation (`800+` users, `~3.7k–4.8k req/day`).
-- **ArtexFleet — Distributed Multi-Node AI Agent Control Plane** *(Independent)*  
-  Full-stack distributed orchestration platform (`Node.js 24 node:sqlite` · `TypeScript` · `React 19` · `SSH2` · `Docker`): `AES-256-GCM` encrypted credential vault, zero-public-exposure SSH tunneling & sub-path reverse proxy, cross-node HITL approval inbox, extracted `~30MB` zero-dep in-memory probing microservice (`SSRF` guard, `2s` hot restart), `SQLite` composite index tuning eliminating a `12s` full-table scan, `39+` server test modules & a 3-node Docker simulation cluster.
+- **高可用多上游 LLM API 网关与路由计费平台** *（线上商业化在运 · 核心开发）*  
+  主导网关与路由架构研发（`Go Gin/Ent` · `Vue 3` · `Python FastAPI/ASGI` · `PostgreSQL` · `Docker`）：构建基于乐观锁（`revision`）的可视化路由工作台，实现全局配比、日配额与故障接替链的事务原子发布及安全回滚；设计 ASGI 边缘网关，覆盖分层等待预算、流式抗截断续写、50ms 计费前拒答校验免扣、P95 首字延迟全链路追踪、蓝绿离线测试门禁及自动化 FinOps 毛利对账（支撑 `800+` 注册用户、日均 `3,700–4,800` 次调用稳定运行）。
+- **ArtexFleet · 分布式多节点 AI Agent 集群控制面** *（独立研发）*  
+  全栈分布式集群管控平台（`Node.js 24 node:sqlite` · `TypeScript` · `React 19` · `SSH2` · `Docker`）：支持多节点环境预检、双架构容器滚动升级与全量备份；`AES-256-GCM` 本地凭据密库配合随机端口 SSH 隧道与子路径反代实现管控面零公网暴露；落地跨节点人工审批（HITL）收件箱、独立 `~30MB` 零依赖纯内存验活微服务（`SSRF` 防护 / `2s` 热重启），并通过重构 `SQLite` 复合索引消除 `12 秒` 全表扫描瓶颈，配套 `39+` 服务端测试模块与 3 节点本地模拟集群校验门禁。
 
 ---
 
-### 📦 Selected Open-Source & Research
+### 📦 代表开源与科研成果
 
-| Project / Paper | Role & Stack | Highlights |
+| 项目 / 论文 | 角色与技术栈 | 核心亮点 |
 |---|---|---|
-| **[Astrmira/TriviumDB](https://github.com/Astrmira/TriviumDB)** | Core Contributor · `Rust` `TypeScript` | 7 merged PRs: built the V4/V4.1 unified graph & split-diff document Web Console + AI Copilot + visual regression test infra; audited & fixed concurrency lock-release, negative `topK`, integer-overflow DoS, and idempotent `unlink` bugs; synced `napi` TypeScript bindings. |
-| **[QWQcool/dsh-trivium](https://github.com/QWQcool/dsh-trivium)** | Author · `TypeScript` `TriviumDB` | In-process graph memory kernel for DeepSeek Harness (single `.tdb` per workspace, zero extra server process, bounded live queries & citation audit snapshots; `11.8k+` cumulative npm downloads). |
-| **[QuIVer (VLDB 2027 · PVLDB Vol. 20)](https://arxiv.org/html/2605.02171)** | 3rd Author · `CCF-A` `C++` `ANN` | Training-free binary quantization ANN graph index (`>=88%` recall across 12 million-scale datasets, `2.5–5.5×` throughput vs DiskANN/HNSW, `<0.9GB` hot memory); contributed C++ v1 quantization kernel, concurrent graph build design, and WebUI visualization. |
-| **[Astrmira/Varin](https://github.com/Astrmira/Varin)** | Contributor · `TypeScript` | Merged startup compatibility fix for the open-source Agent harness workbench. |
-| **[QWQcool/KnowledgeBase-Rag-Vllm](https://github.com/QWQcool/KnowledgeBase-Rag-Vllm)** | Author · `TypeScript` `LangGraph` | Enterprise Agentic RAG Q&A engine with retrieval evaluation suite, streaming citations, and multi-KB permission isolation. |
+| **[Astrmira/TriviumDB](https://github.com/Astrmira/TriviumDB)** | 核心贡献者 · `Rust` `TypeScript` | 195★ 嵌入式向量+图谱+文档一体数据库（QuIVer 工业落地），合入 **7 个核心 PR**：主导内置 V4/V4.1 统一图谱探索与节点文档分屏 Diff 控制台（AI Copilot + 视觉回归测试体系），审计修复并发锁释放、`topK` 越界、整数溢出 DoS 与幂等删除缺陷，同步 `napi` 类型绑定。 |
+| **[QWQcool/dsh-trivium](https://github.com/QWQcool/dsh-trivium)** | 作者 · `TypeScript` `TriviumDB` | DeepSeek Harness 进程内图记忆内核：单 `.tdb` 文件零额外服务进程，支持有界实时查询与引用审计快照，**npm 累计下载 1.2 万+**。 |
+| **[QuIVer（VLDB 2027 · PVLDB Vol. 20）](https://arxiv.org/html/2605.02171)** | 第三作者 · `CCF-A` `C++` `ANN` | 免训练二值量化 ANN 图索引（12 个百万级数据集召回 `≥88%`、吞吐较 DiskANN/HNSW 高 `2.5–5.5×`、热内存 `<0.9GB`），参与初版 C++ 量化编码内核、并发建图架构设计与 WebUI 可视化界面。 |
+| **[QWQcool/AstrmiraVideo](https://github.com/QWQcool/AstrmiraVideo)** | 作者 · `Node 22` `Fastify 5` `React 19` `ComfyUI` | 双轨 AIGC 视频与图像生产工作台：支持多机异构 ComfyUI 算力调度与火山方舟 BYOK 云端轨、DAG 节点编排与乐观锁画布、WebCodecs 浏览器端多轨剪辑、Zod 契约门禁（`CONTRACT V2.111`）。 |
+| **[QWQcool/VDACC](https://github.com/QWQcool/VDACC)** | 作者 · `TypeScript` `Bun` `MCP` `SQLite FTS5` | 多平台媒体采集与调度内核：提供 CLI、本地 Web、`stdio MCP` 与 Android 独立端，支持 `artifacts` 可核验交付清单与 FTS5 本地素材检索。 |
+| **[QWQcool/GameHall](https://github.com/QWQcool/GameHall)** | 作者 · `C++` `Select EventLoop` `ImGui` | 轻量级 C++ 联网游戏大厅：双事件循环（主循环 + 独立 DB 循环）、Select 非阻塞 IO、顶号二次确认与 15×15 服务端权威对战。 |
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ 技术栈
 
 <div align="center">
 
@@ -60,6 +61,6 @@
 
 ---
 
-### 📮 Contact
+### 📮 联系方式
 
-**Email**: `1330494624@qq.com`　|　**Tech Blog**: [Tencent Cloud Developer Community (2024 Annual Author)](https://cloud.tencent.com/developer/user/10787455)　|　**GitHub**: [github.com/QWQcool](https://github.com/QWQcool)
+**邮箱**：`1330494624@qq.com`　|　**技术专栏**：[腾讯云开发者社区（2024 年度作者）](https://cloud.tencent.com/developer/user/10787455)　|　**GitHub**：[github.com/QWQcool](https://github.com/QWQcool)
