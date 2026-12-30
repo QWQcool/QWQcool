@@ -40,4 +40,4 @@
 
 ### 📮 联系方式
 
-**邮箱**：`1330494624@qq.com`　|　**技术专栏**：[腾讯云开发者社区（2024 年度作者）](https://cloud.tencent.com/developer/user/10787455)　|　**GitHub**：[github.com/QWQcool](https://github.com/QWQcool)
+**邮箱**：`1330494624@qq.com`　|　**GitHub**：[github.com/QWQcool](https://github.com/QWQcool)
