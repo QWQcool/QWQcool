@@ -3,7 +3,6 @@
 # 你好，我是 QWQcool 👋
 
 **AI 全栈与基础设施工程师**  
-*多上游 LLM 网关路由 · 嵌入式向量/图记忆引擎*
 
 [![Commits 90d](https://img.shields.io/badge/Commits_90d-1065-2f6fb2)](https://github.com/QWQcool?tab=overview&from=2026-10-01&to=2026-12-30)
 [![VLDB 2027](https://img.shields.io/badge/VLDB_2027-CCF--A_已录用-1c3557)](https://arxiv.org/html/2605.02171)
