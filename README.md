@@ -4,7 +4,7 @@
 
 **AI 全栈与基础设施工程师**  
 
-[![Commits 90d](https://img.shields.io/badge/Commits_90d-1082-2f6fb2)](https://github.com/QWQcool?tab=overview&from=2026-10-03&to=2027-01-01)
+[![Commits 90d](https://img.shields.io/badge/Commits_90d-1083-2f6fb2)](https://github.com/QWQcool?tab=overview&from=2026-10-04&to=2027-01-02)
 [![VLDB 2027](https://img.shields.io/badge/VLDB_2027-CCF--A_已录用-1c3557)](https://arxiv.org/html/2605.02171)
 [![dsh-trivium npm](https://img.shields.io/npm/dt/dsh-trivium?label=dsh-trivium%20npm&color=2f6fb2)](https://www.npmjs.com/package/dsh-trivium)
 [![Tencent Cloud](https://img.shields.io/badge/腾讯云社区-2024_年度作者-2f6fb2)](https://cloud.tencent.com/developer/user/10787455)
